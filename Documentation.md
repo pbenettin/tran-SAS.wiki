@@ -1,7 +1,7 @@
 # **QUICK START** 
 
 ## Introduction
-The _tran-SAS_ package includes a set of codes to model tracer transport and residence time distributions in hydrologic systems, using a StorAge Selection (SAS) function approach. The code is written in Matlab® and is intended to be an easy-to-use tool for researchers who do not have deep knowledge of SAS function approaches. The package includes a basic model of solute transport for tracer inputs entering the system through atmospheric precipitation, but it can be edited by the user to deal with more complex (e.g. non-conservative) solutes.
+The _tran-SAS_ package includes a set of codes to model tracer transport and residence time distributions in hydrologic systems, using a StorAge Selection (SAS) function approach. The code is written in MATLAB and is intended to be an easy-to-use tool for researchers who do not have deep knowledge of SAS function approaches. The package includes a basic model of solute transport for tracer inputs entering the system through atmospheric precipitation, but it can be edited by the user to deal with more complex (e.g. non-conservative) solutes.
 
 ## Running the model
 The model is ready-to-go and can be run by launching the model starter (`model_STARTER.m`). The starter prepares and runs the SAS model for the specified case study. Simulation output is automatically saved and visualized through a simple plotting script.    
@@ -123,7 +123,7 @@ Many other outputs can be computed, such as ET age distributions, and timeseries
 
 
 ### the model function SAS_odesolver
-The model function `SAS_odesolver.m` uses a built-in Matlab® ode solver to solve the age Master Equation. The code is organized in the same way as the SAS_EFs code and only differs in the way the rank storage S_T is computed. This higher-order implementation is slower but more accurate so it can be conveniently used as a control on the numerical accuracy of the Euler Forward scheme.
+The model function `SAS_odesolver.m` uses a built-in MATLAB ode solver to solve the age Master Equation. The code is organized in the same way as the SAS_EFs code and only differs in the way the rank storage S_T is computed. This higher-order implementation is slower but more accurate so it can be conveniently used as a control on the numerical accuracy of the Euler Forward scheme.
 
 
 ## results display
