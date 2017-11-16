@@ -142,7 +142,7 @@ In the first example, stream concentration is damped and the signal is almost sy
 
 
 In the second example, stream tracer response is strongly damped and delayed (about 6 months) with respect to precipitation concentration signal. Age distributions are less spread out than in the previous case, having low young water contribution and also low contributions from water older than 3 years.
-![example 2, lysimeter ](https://github.com/pbenettin/pre-release_AME-SAS-0.0.1/blob/master/results/ex-2.png)
+[[/img/ex-2.png|ALT TEXT]]
 
 ## editing the codes
 The codes are intended to be an illustrative tool to be edited. The code structure makes it easy to implement different model functions (e.g. with a different numerical implementation, or with a solute cycling component) and call the different functions from the model starter. The user is encouraged to edit the codes!
