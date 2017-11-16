@@ -138,7 +138,7 @@ The default case study can be used to assess the differences among systems with 
 Both examples are run with a 4-year spinup period (obtained by repeating the first 2 years of data twice) and using parameter example 1 (simple power-law SAS functions for both Q and ET). The first example (wet catchment) is done using a SASQ function with affinity for young ages (k_Q=0.6), a SASET function with neutral affinity (k_ET=1) and a 1.5 meter storage (S0=1500). The second example is done using a SASQ function with affinity for older ages (k_Q=3), a SASET function with neutral affinity (k_ET=1) and a 0.8 meter storage (S0=800). The default output figures are shown below for the two examples. To simplify visualization, measured stream concentration was removed from the plots. 
 
 In the first example, stream concentration is damped and the signal is almost synchronous with precipitation concentration. The corresponding age distributions include many young elements but also a long old water tail (20% of the distribution is older than 3 years). 
-![example 1, wet catchment ](https://github.com/pbenettin/pre-release_AME-SAS-0.0.1/blob/master/results/ex-1.png)
+[[/img/ex-1.png|ALT TEXT]]
 
 
 In the second example, stream tracer response is strongly damped and delayed (about 6 months) with respect to precipitation concentration signal. Age distributions are less spread out than in the previous case, having low young water contribution and also low contributions from water older than 3 years.
